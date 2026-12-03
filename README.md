@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[superagi-2026-09-30.md](./articles/superagi-2026-09-30.md)** — SuperAGI (2026-09-30)
+**[asi-work-2026-12-03.md](./articles/asi-work-2026-12-03.md)** — ASI:Work (2026-12-03)
 
 ---
 
@@ -137,6 +137,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [babyagi-2026-09-02.md](./articles/babyagi-2026-09-02.md) | babyagi | 2026-09-02 |
 | [babyagi-2026-04-19.md](./articles/babyagi-2026-04-19.md) | babyagi | 2026-04-19 |
 | [autogpt-2026-06-11.md](./articles/autogpt-2026-06-11.md) | autogpt | 2026-06-11 |
+| [asi-work-2026-12-03.md](./articles/asi-work-2026-12-03.md) | asi-work | 2026-12-03 |
 | [apple-2026-09-03.md](./articles/apple-2026-09-03.md) | apple | 2026-09-03 |
 | [anyscale-2026-08-31.md](./articles/anyscale-2026-08-31.md) | anyscale | 2026-08-31 |
 | [anyscale-2026-06-04.md](./articles/anyscale-2026-06-04.md) | anyscale | 2026-06-04 |
