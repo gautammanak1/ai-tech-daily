@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[asi-work-2026-12-03.md](./articles/asi-work-2026-12-03.md)** — ASI:Work (2026-12-03)
+**[adept-2026-12-04.md](./articles/adept-2026-12-04.md)** — Adept AI (2026-12-04)
 
 ---
 
@@ -153,6 +153,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [agno-2026-06-10.md](./articles/agno-2026-06-10.md) | agno | 2026-06-10 |
 | [agno-2026-05-03.md](./articles/agno-2026-05-03.md) | agno | 2026-05-03 |
 | [adobe-2026-09-21.md](./articles/adobe-2026-09-21.md) | adobe | 2026-09-21 |
+| [adept-2026-12-04.md](./articles/adept-2026-12-04.md) | adept | 2026-12-04 |
 | [adept-2026-09-28.md](./articles/adept-2026-09-28.md) | adept | 2026-09-28 |
 | [adept-2026-05-15.md](./articles/adept-2026-05-15.md) | adept | 2026-05-15 |
 | [2026-04-05-2.md](./articles/2026-04-05-2.md) | 2026 | 04-05-2 |
