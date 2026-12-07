@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[adept-2026-12-04.md](./articles/adept-2026-12-04.md)** — Adept AI (2026-12-04)
+**[qualcomm-2026-12-07.md](./articles/qualcomm-2026-12-07.md)** — Qualcomm (2026-12-07)
 
 ---
 
@@ -47,6 +47,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [runway-2026-08-04.md](./articles/runway-2026-08-04.md) | runway | 2026-08-04 |
 | [runway-2026-04-27.md](./articles/runway-2026-04-27.md) | runway | 2026-04-27 |
 | [render-2026-07-02.md](./articles/render-2026-07-02.md) | render | 2026-07-02 |
+| [qualcomm-2026-12-07.md](./articles/qualcomm-2026-12-07.md) | qualcomm | 2026-12-07 |
 | [qualcomm-2026-07-07.md](./articles/qualcomm-2026-07-07.md) | qualcomm | 2026-07-07 |
 | [qdrant-2026-08-20.md](./articles/qdrant-2026-08-20.md) | qdrant | 2026-08-20 |
 | [pydantic-ai-2026-08-26.md](./articles/pydantic-ai-2026-08-26.md) | pydantic-ai | 2026-08-26 |
