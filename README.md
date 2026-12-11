@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[coreweave-2026-12-10.md](./articles/coreweave-2026-12-10.md)** — CoreWeave (2026-12-10)
+**[llamaindex-2026-12-11.md](./articles/llamaindex-2026-12-11.md)** — LlamaIndex (2026-12-11)
 
 ---
 
@@ -71,6 +71,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [midjourney-2026-05-14.md](./articles/midjourney-2026-05-14.md) | midjourney | 2026-05-14 |
 | [meta-2026-04-22.md](./articles/meta-2026-04-22.md) | meta | 2026-04-22 |
 | [mcp-ecosystem-2026-04-10.md](./articles/mcp-ecosystem-2026-04-10.md) | mcp-ecosystem | 2026-04-10 |
+| [llamaindex-2026-12-11.md](./articles/llamaindex-2026-12-11.md) | llamaindex | 2026-12-11 |
 | [llamaindex-2026-04-18.md](./articles/llamaindex-2026-04-18.md) | llamaindex | 2026-04-18 |
 | [leonardoai-2026-06-05.md](./articles/leonardoai-2026-06-05.md) | leonardoai | 2026-06-05 |
 | [langchain-2026-08-25.md](./articles/langchain-2026-08-25.md) | langchain | 2026-08-25 |
