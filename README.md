@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[llamaindex-2026-12-11.md](./articles/llamaindex-2026-12-11.md)** — LlamaIndex (2026-12-11)
+**[groq-2026-12-15.md](./articles/groq-2026-12-15.md)** — Groq (2026-12-15)
 
 ---
 
@@ -89,6 +89,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [inflection-2026-08-10.md](./articles/inflection-2026-08-10.md) | inflection | 2026-08-10 |
 | [inflection-2026-04-20.md](./articles/inflection-2026-04-20.md) | inflection | 2026-04-20 |
 | [harvey-2026-05-21.md](./articles/harvey-2026-05-21.md) | harvey | 2026-05-21 |
+| [groq-2026-12-15.md](./articles/groq-2026-12-15.md) | groq | 2026-12-15 |
 | [groq-2026-08-21.md](./articles/groq-2026-08-21.md) | groq | 2026-08-21 |
 | [groq-2026-05-26.md](./articles/groq-2026-05-26.md) | groq | 2026-05-26 |
 | [google-2026-08-17.md](./articles/google-2026-08-17.md) | google | 2026-08-17 |
