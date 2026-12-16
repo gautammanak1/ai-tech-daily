@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[replicate-2026-12-16.md](./articles/replicate-2026-12-16.md)** — Replicate (2026-12-16)
+**[anyscale-2026-12-16.md](./articles/anyscale-2026-12-16.md)** — Anyscale (2026-12-16)
 
 ---
 
@@ -146,6 +146,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [autogpt-2026-06-11.md](./articles/autogpt-2026-06-11.md) | autogpt | 2026-06-11 |
 | [asi-work-2026-12-03.md](./articles/asi-work-2026-12-03.md) | asi-work | 2026-12-03 |
 | [apple-2026-09-03.md](./articles/apple-2026-09-03.md) | apple | 2026-09-03 |
+| [anyscale-2026-12-16.md](./articles/anyscale-2026-12-16.md) | anyscale | 2026-12-16 |
 | [anyscale-2026-08-31.md](./articles/anyscale-2026-08-31.md) | anyscale | 2026-08-31 |
 | [anyscale-2026-06-04.md](./articles/anyscale-2026-06-04.md) | anyscale | 2026-06-04 |
 | [anthropic-safety-2026-09-04.md](./articles/anthropic-safety-2026-09-04.md) | anthropic-safety | 2026-09-04 |
