@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[groq-2026-12-15.md](./articles/groq-2026-12-15.md)** — Groq (2026-12-15)
+**[replicate-2026-12-16.md](./articles/replicate-2026-12-16.md)** — Replicate (2026-12-16)
 
 ---
 
@@ -46,6 +46,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [salesforce-2026-04-15.md](./articles/salesforce-2026-04-15.md) | salesforce | 2026-04-15 |
 | [runway-2026-08-04.md](./articles/runway-2026-08-04.md) | runway | 2026-08-04 |
 | [runway-2026-04-27.md](./articles/runway-2026-04-27.md) | runway | 2026-04-27 |
+| [replicate-2026-12-16.md](./articles/replicate-2026-12-16.md) | replicate | 2026-12-16 |
 | [render-2026-07-02.md](./articles/render-2026-07-02.md) | render | 2026-07-02 |
 | [qualcomm-2026-12-07.md](./articles/qualcomm-2026-12-07.md) | qualcomm | 2026-12-07 |
 | [qualcomm-2026-07-07.md](./articles/qualcomm-2026-07-07.md) | qualcomm | 2026-07-07 |
