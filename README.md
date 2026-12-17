@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[anyscale-2026-12-16.md](./articles/anyscale-2026-12-16.md)** — Anyscale (2026-12-16)
+**[cohere-2026-12-17.md](./articles/cohere-2026-12-17.md)** — Cohere (2026-12-17)
 
 ---
 
@@ -124,6 +124,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [coreweave-2026-12-10.md](./articles/coreweave-2026-12-10.md) | coreweave | 2026-12-10 |
 | [coreweave-2026-12-08.md](./articles/coreweave-2026-12-08.md) | coreweave | 2026-12-08 |
 | [composio-2026-12-09.md](./articles/composio-2026-12-09.md) | composio | 2026-12-09 |
+| [cohere-2026-12-17.md](./articles/cohere-2026-12-17.md) | cohere | 2026-12-17 |
 | [cohere-2026-04-12.md](./articles/cohere-2026-04-12.md) | cohere | 2026-04-12 |
 | [cognition-2026-09-18.md](./articles/cognition-2026-09-18.md) | cognition | 2026-09-18 |
 | [cognition-2026-07-01.md](./articles/cognition-2026-07-01.md) | cognition | 2026-07-01 |
