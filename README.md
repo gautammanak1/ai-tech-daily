@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[lumaai-2026-12-18.md](./articles/lumaai-2026-12-18.md)** — Luma AI (2026-12-18)
+**[semantic-kernel-2026-12-21.md](./articles/semantic-kernel-2026-12-21.md)** — Semantic Kernel (2026-12-21)
 
 ---
 
@@ -39,6 +39,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [tabnine-2026-06-02.md](./articles/tabnine-2026-06-02.md) | tabnine | 2026-06-02 |
 | [superagi-2026-09-30.md](./articles/superagi-2026-09-30.md) | superagi | 2026-09-30 |
 | [supabase-2026-04-16.md](./articles/supabase-2026-04-16.md) | supabase | 2026-04-16 |
+| [semantic-kernel-2026-12-21.md](./articles/semantic-kernel-2026-12-21.md) | semantic-kernel | 2026-12-21 |
 | [scaleai-2026-05-27.md](./articles/scaleai-2026-05-27.md) | scaleai | 2026-05-27 |
 | [samsung-2026-06-01.md](./articles/samsung-2026-06-01.md) | samsung | 2026-06-01 |
 | [samsung-2026-05-25.md](./articles/samsung-2026-05-25.md) | samsung | 2026-05-25 |
