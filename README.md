@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[semantic-kernel-2026-12-21.md](./articles/semantic-kernel-2026-12-21.md)** — Semantic Kernel (2026-12-21)
+**[cruise-2026-12-22.md](./articles/cruise-2026-12-22.md)** — Cruise (2026-12-22)
 
 ---
 
@@ -120,6 +120,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [cursor-2026-09-01.md](./articles/cursor-2026-09-01.md) | cursor | 2026-09-01 |
 | [cursor-2026-05-11.md](./articles/cursor-2026-05-11.md) | cursor | 2026-05-11 |
 | [cursor-2026-04-05.md](./articles/cursor-2026-04-05.md) | cursor | 2026-04-05 |
+| [cruise-2026-12-22.md](./articles/cruise-2026-12-22.md) | cruise | 2026-12-22 |
 | [cruise-2026-09-14.md](./articles/cruise-2026-09-14.md) | cruise | 2026-09-14 |
 | [crewai-2026-08-13.md](./articles/crewai-2026-08-13.md) | crewai | 2026-08-13 |
 | [crewai-2026-05-12.md](./articles/crewai-2026-05-12.md) | crewai | 2026-05-12 |
