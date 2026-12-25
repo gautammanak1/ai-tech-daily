@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[rivet-2026-12-24.md](./articles/rivet-2026-12-24.md)** — Rivet (2026-12-24)
+**[pydantic-ai-2026-12-25.md](./articles/pydantic-ai-2026-12-25.md)** — Pydantic AI (2026-12-25)
 
 ---
 
@@ -54,6 +54,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [qualcomm-2026-12-07.md](./articles/qualcomm-2026-12-07.md) | qualcomm | 2026-12-07 |
 | [qualcomm-2026-07-07.md](./articles/qualcomm-2026-07-07.md) | qualcomm | 2026-07-07 |
 | [qdrant-2026-08-20.md](./articles/qdrant-2026-08-20.md) | qdrant | 2026-08-20 |
+| [pydantic-ai-2026-12-25.md](./articles/pydantic-ai-2026-12-25.md) | pydantic-ai | 2026-12-25 |
 | [pydantic-ai-2026-08-26.md](./articles/pydantic-ai-2026-08-26.md) | pydantic-ai | 2026-08-26 |
 | [pydantic-ai-2026-07-27.md](./articles/pydantic-ai-2026-07-27.md) | pydantic-ai | 2026-07-27 |
 | [pydantic-ai-2026-05-22.md](./articles/pydantic-ai-2026-05-22.md) | pydantic-ai | 2026-05-22 |
