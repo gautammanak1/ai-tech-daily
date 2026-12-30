@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[writer-2026-12-29.md](./articles/writer-2026-12-29.md)** — Writer (2026-12-29)
+**[alephalpha-2026-12-30.md](./articles/alephalpha-2026-12-30.md)** — Aleph Alpha (2026-12-30)
 
 ---
 
@@ -162,6 +162,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [anthropic-2026-06-24.md](./articles/anthropic-2026-06-24.md) | anthropic | 2026-06-24 |
 | [amd-2026-04-30.md](./articles/amd-2026-04-30.md) | amd | 2026-04-30 |
 | [amazon-2026-04-14.md](./articles/amazon-2026-04-14.md) | amazon | 2026-04-14 |
+| [alephalpha-2026-12-30.md](./articles/alephalpha-2026-12-30.md) | alephalpha | 2026-12-30 |
 | [alephalpha-2026-08-18.md](./articles/alephalpha-2026-08-18.md) | alephalpha | 2026-08-18 |
 | [ai21-2026-09-15.md](./articles/ai21-2026-09-15.md) | ai21 | 2026-09-15 |
 | [ai21-2026-08-12.md](./articles/ai21-2026-08-12.md) | ai21 | 2026-08-12 |
