@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[alephalpha-2026-12-30.md](./articles/alephalpha-2026-12-30.md)** — Aleph Alpha (2026-12-30)
+**[figureai-2026-12-31.md](./articles/figureai-2026-12-31.md)** — Figure AI (2026-12-31)
 
 ---
 
@@ -106,6 +106,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [github-copilot-2026-05-08.md](./articles/github-copilot-2026-05-08.md) | github-copilot | 2026-05-08 |
 | [gautammanak-2026-08-17.md](./articles/gautammanak-2026-08-17.md) | gautammanak | 2026-08-17 |
 | [flowise-2026-09-22.md](./articles/flowise-2026-09-22.md) | flowise | 2026-09-22 |
+| [figureai-2026-12-31.md](./articles/figureai-2026-12-31.md) | figureai | 2026-12-31 |
 | [figureai-2026-08-28.md](./articles/figureai-2026-08-28.md) | figureai | 2026-08-28 |
 | [figureai-2026-08-24.md](./articles/figureai-2026-08-24.md) | figureai | 2026-08-24 |
 | [figureai-2026-07-30.md](./articles/figureai-2026-07-30.md) | figureai | 2026-07-30 |
