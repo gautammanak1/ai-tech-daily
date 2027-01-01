@@ -8,7 +8,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 
 ## Latest Article
 
-**[figureai-2026-12-31.md](./articles/figureai-2026-12-31.md)** — Figure AI (2026-12-31)
+**[adobe-2027-01-01.md](./articles/adobe-2027-01-01.md)** — Adobe (2027-01-01)
 
 ---
 
@@ -171,6 +171,7 @@ Each day, the agent **picks a different company** (Google, Microsoft, OpenAI, An
 | [ai21-2026-04-10.md](./articles/ai21-2026-04-10.md) | ai21 | 2026-04-10 |
 | [agno-2026-06-10.md](./articles/agno-2026-06-10.md) | agno | 2026-06-10 |
 | [agno-2026-05-03.md](./articles/agno-2026-05-03.md) | agno | 2026-05-03 |
+| [adobe-2027-01-01.md](./articles/adobe-2027-01-01.md) | adobe | 2027-01-01 |
 | [adobe-2026-09-21.md](./articles/adobe-2026-09-21.md) | adobe | 2026-09-21 |
 | [adept-2026-12-04.md](./articles/adept-2026-12-04.md) | adept | 2026-12-04 |
 | [adept-2026-09-28.md](./articles/adept-2026-09-28.md) | adept | 2026-09-28 |
